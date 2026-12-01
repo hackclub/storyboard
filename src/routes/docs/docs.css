@@ -44,6 +44,25 @@
 	transform: translateX(0);
 }
 
+/* Hack Club flag: sits in its own row above the brand link so the two click
+   targets don't overlap (it used to be absolutely positioned on top of it). */
+.docs-hc-flag {
+	display: block;
+	width: 3rem;
+	margin: -0.75rem 0 0.5rem 0.5rem;
+	transition: transform 200ms ease;
+}
+
+.docs-hc-flag:hover {
+	transform: scale(1.05);
+}
+
+.docs-hc-flag img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
 .docs-brand {
 	display: flex;
 	align-items: center;

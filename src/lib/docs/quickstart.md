@@ -1,6 +1,6 @@
 ---
 title: Storyboard Quickstart Guide
-description: Don't know where to start? Follow along with this guide and you'll learn everything you need to make your very own visual novel for Storyboard :D
+description: Don't know where to start? Follow along with this guide by @lilyn and you'll learn everything you need to make your very own visual novel for Storyboard :D
 order: 1
 category: Quickstart
 ---
@@ -320,22 +320,4 @@ Ok ok, is it done? Are you satisfied with what you are about to publish?? Then g
 
 Click this button and then save! 
 
-**HOORAY!!! YOU JUST FINISHED THE QUICKSTART!! NOW GO AND WRITE YOUR OWNNN STORY!!!! YOU CAN DO THIS!!!**   
-**ASSET LIBRARIES**
-
-| [https://potat0master.itch.io/free-visual-novel-backgrounds-starter-pack](https://potat0master.itch.io/free-visual-novel-backgrounds-starter-pack)  |  |
-| :---- | :---- |
-| [https://lemmasoft.renai.us/forums/viewtopic.php?f=52&t=17302](https://lemmasoft.renai.us/forums/viewtopic.php?f=52&t=17302) |  |
-| [https://wattson.itch.io/kinetic-text-tags](https://wattson.itch.io/kinetic-text-tags)  |  |
-| [https://chulagames.itch.io/visualnovelspritebychulang](https://chulagames.itch.io/visualnovelspritebychulang) |  |
-| [https://chulagames.itch.io/visual-novel-sprites-by-chulang](https://chulagames.itch.io/visual-novel-sprites-by-chulang)  |  |
-|  |  |
-
-**SOUND EFFECTS**
-
-| [https://freesound.org/](https://freesound.org/)  |  |
-| :---- | :---- |
-| [https://sfxr.me/](https://sfxr.me/)  |  |
-| [https://www.zapsplat.com/](https://www.zapsplat.com/)  |  |
-| [https://pixabay.com/sound-effects/](https://pixabay.com/sound-effects/)  |  |
-| [https://studio.youtube.com/](https://studio.youtube.com/)  |  |
+**HOORAY!!! YOU JUST FINISHED THE QUICKSTART!! NOW GO AND WRITE YOUR OWNNN STORY!!!! YOU CAN DO THIS!!!**

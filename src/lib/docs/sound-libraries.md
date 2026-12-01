@@ -15,7 +15,7 @@ SFX and music can make a game WAY more immersive! Read this for some SFX/music l
 ### Sound Effects
 | Library | Link | Description |
 | --- | --- | --- |
-| placeholder | placeholder | placeholder |
+| Freesound | [freesound.org](https://freesound.org/) | This is the best one I have seen so far, you just need an account to download the files. However, they are .wav files. At times they may not emit sound when used in your vn because of the volume. Just use a .wav to .mp3 converter in that case. - [@lilyn](https://hackclub.enterprise.slack.com/team/U0BT63XMKHV)|
 
 ### Music
 | Library | Link | Description |
@@ -27,11 +27,3 @@ SFX and music can make a game WAY more immersive! Read this for some SFX/music l
 | OpenTracks | [opentracks.com/en](https://opentracks.com/en) | Like FMA but mostly Japanese. Again, check individual pieces for their CC licenses. You may need to use a translator | 
 
 > thank you so much to [@slushiesand](https://hackclub.enterprise.slack.com/team/U09TUV4FUKE) for many of the music libraries btw!! our heart goes out to u. (- Kat from the Storyboard team)
-
-
-## Sound Design Tips
-1. blablabla
-    - blablalbalbla
-2. great helpful advice
-    - yep! super great and helpful!
-    - hi if you're reading this

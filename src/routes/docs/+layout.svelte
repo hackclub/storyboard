@@ -24,8 +24,8 @@
 		class:is-open={open}
 		aria-label="Documentation navigation"
 	>
-		<a href="https://hackclub.com" target="_blank">
-			<img src="/hc-flag.webp" alt="hackclub flag" class="absolute top-3 left-6 w-12" />
+		<a class="docs-hc-flag" href="https://hackclub.com" target="_blank">
+			<img src="/hc-flag.webp" alt="Hack Club flag" />
 		</a>
 		<a class="docs-brand" href="/">
 			<img src="/cat.webp" alt="" />
