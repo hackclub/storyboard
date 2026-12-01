@@ -318,7 +318,7 @@
 							target="_blank"
 							class="text-purple-mid underline hover:decoration-wavy">Ren'Py</a
 						>. Check out our
-						<a href="/placeholder" class="text-purple-mid underline hover:decoration-wavy"
+						<a href="/docs" class="text-purple-mid underline hover:decoration-wavy"
 							>guides!</a
 						>
 						And don't forget to post your progress - read the canvas titled
@@ -465,13 +465,13 @@
 				class="guides-grid m-6 grid w-full grid-cols-1 md:w-3/4 md:grid-cols-2 lg:w-2/3 xl:w-1/2"
 			>
 				<a
-					href="/placeholder"
+					href="/docs/quickstart"
 					class="guide-container"
 				>
 					<img src="/cat.webp" alt="" class="h-20 w-25" />
 					<div class="flex w-full flex-col gap-2 text-left">
 						<h1 class="text-xl leading-5">Storyboard 101: Quickstart Guide</h1>
-						<p>by @Kaylee</p>
+						<p>by @lilyn</p>
 					</div>
 				</a>
 				<a
