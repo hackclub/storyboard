@@ -60,7 +60,7 @@
 			title: 'Stickers',
 			hours: 'free!',
 			description: 'limited edition for storyboardtober participants!',
-			src: '/theme-stickers/apple.webp'
+			src: '/storyboardtober-stickers/apple.webp'
 		},
 		{
 			title: 'Steam Dev License',
@@ -192,7 +192,7 @@
 <div>
 	<!-- navbar -->
 	<div
-		class="navbar fixed top-0 z-20 flex w-screen items-center justify-between bg-black/50 p-6 px-12 backdrop-blur-xs"
+		class="navbar fixed top-0 z-20 flex w-full items-center justify-between bg-black/50 p-6 px-12 backdrop-blur-xs"
 	>
 		<a href="https://hackclub.com" target="_blank">
 			<img src="hc-flag.webp" class="w-30 duration-200 hover:scale-105" alt="hack club flag" />
@@ -214,7 +214,7 @@
 	<!-- hero -->
 	<div
 		id="hero"
-		class="hero flex h-screen w-screen flex-col items-center justify-center gap-2 bg-[url('/bg-hero.webp')] bg-cover"
+		class="hero flex h-screen w-full flex-col items-center justify-center gap-2 bg-[url('/bg-hero.webp')] bg-cover"
 	>
 		<img
 			src="/logo-with-caption.webp"
@@ -225,7 +225,7 @@
 			make a visual novel, get cool prizes!
 		</h1>
 		<h1 class="text-glow max-w-2xl text-center text-xl text-yellow md:text-2xl">
-			<b>Storyboardtober is currently running!</b> make a visual novel in 1 month, and get prizes EVERY
+			<b>The Storyboard Advent Calendar is currently running!</b> make a visual novel in 1 month, and get prizes EVERY
 			DAY.
 		</h1>
 		<div class="m-6 flex w-full flex-col items-center justify-center gap-4 md:w-1/2 md:flex-row">
@@ -363,16 +363,17 @@
 
 			<div class="sbtb-box yellow mx-4!">
 				<h1 class="mx-6 mb-4 text-2xl text-purple-darkest underline md:text-3xl">
-					how to get free stickers for <b>Storyboardtober</b>
+					how to get free stickers from <b>The Storyboard Advent Calendar</b>
 				</h1>
 				<ol class="list-decimal px-4 text-left text-lg leading-10 text-purple-dark md:text-xl">
 					<li>
 						work on your visual novel for just 1 hour every day! (yes, you can work on it for
 						longer.)
 					</li>
-					<li>incorporate the theme of the day into your visual novel somehow :0</li>
+					<!-- <li>incorporate the theme of the day into your visual novel somehow :0</li> -->
 					<li>post what you did in your #storyboard message thread!</li>
-					<li>get a unique sticker for every day that you work on your project!</li>
+					<li>ship your game by January 10, 2027</li>
+					<li>get a unique sticker for every day that you worked on your project!</li>
 					<li>get a bigger prize at the end!!!</li>
 					<li>you'll have YOUR OWN visual novel, a bunch of stickers & and an awesome prize :D</li>
 				</ol>

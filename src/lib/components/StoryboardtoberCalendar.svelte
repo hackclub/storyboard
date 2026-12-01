@@ -77,9 +77,10 @@
 <section class="sbtb-calendar" aria-label="{MONTH_LABEL} {CALENDAR_YEAR} theme calendar">
 	<header class="sbtb-cal-header">
 		<!-- <h3 class="sbtb-cal-title">{MONTH_LABEL} THEMES!</h3> -->
-		<h3 class="sbtb-cal-title">Storyboardtober THEMES!</h3>
+		<h3 class="sbtb-cal-title">The 2026 Storyboard Advent Calendar!</h3>
 		<p class="sbtb-cal-sub">
-			every day has a theme + a sticker! stickers pop out every day @ midnight
+			stickers pop out every day @ midnight
+			
 			<br /> ✦ <b>{revealedCount}/31</b> out so far
 		</p>
 	</header>
@@ -100,7 +101,7 @@
 				class:sbtb-cal-day--locked={!revealed}
 				class:sbtb-cal-day--today={isToday(entry.day)}
 				style="--accent: {accents[i % accents.length]}; --i: {i}"
-				aria-label="October {entry.day}: {entry.word}, {revealed
+				aria-label="{MONTH_LABEL} {entry.day}: {entry.word}, {revealed
 					? 'sticker revealed'
 					: 'sticker not revealed yet'}"
 			>
