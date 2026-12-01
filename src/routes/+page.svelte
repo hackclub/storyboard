@@ -224,9 +224,12 @@
 		<h1 class="text-glow text-center text-2xl text-teal md:text-3xl">
 			make a visual novel, get cool prizes!
 		</h1>
-		<h1 class="text-glow max-w-2xl text-center text-xl text-yellow md:text-2xl">
-			<b>The Storyboard Advent Calendar is currently running!</b> make a visual novel in 1 month, and get prizes EVERY
-			DAY.
+		<h1 class="text-glow mt-6 max-w-2xl text-center text-xl text-yellow md:text-2xl">
+			<b>THIS MONTH'S THEME: every winter needs a bit of magic.</b>
+		</h1>
+		<h1 class="text-glow max-w-2xl text-center text-md text-yellow md:text-lg">
+			<b>*The Storyboard Advent Calendar is currently running!</b>
+			<br>Get extra stickers for EVERY DAY you work on your game!
 		</h1>
 		<div class="m-6 flex w-full flex-col items-center justify-center gap-4 md:w-1/2 md:flex-row">
 			<a

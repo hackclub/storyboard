@@ -2,10 +2,25 @@
 	display: flex;
 	min-height: 100vh;
 	width: 100%;
+	isolation: isolate;
+	color: var(--color-whiteish);
+}
+
+/* The background sits on a fixed layer so it stays put while the page scrolls,
+   instead of tiling down long pages (which showed visible seams). A fixed
+   pseudo-element is used rather than `background-attachment: fixed`, which iOS
+   Safari ignores. */
+.docs-shell::before {
+	content: '';
+	position: fixed;
+	inset: 0;
+	z-index: -1;
 	background-image: url('/bg-window.webp');
+	background-size: cover;
+	background-position: center;
 	background-color: rgba(48, 40, 101, 0.85);
 	background-blend-mode: darken;
-	color: var(--color-whiteish);
+	pointer-events: none;
 }
 /* ---------- sidebar ---------- */
 
