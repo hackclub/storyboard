@@ -40,6 +40,11 @@
 			name: 'august ren',
 			src: '/pfp_yule.webp',
 			link: ''
+		},
+		{
+			name: 'sabrina ly (lilyn)',
+			src: '/pfp_lilyn.webp',
+			link: ''
 		}
 	];
 </script>
