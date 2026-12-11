@@ -64,7 +64,7 @@
 		{
 			title: 'Stickers',
 			hours: 'free!',
-			description: 'limited edition for storyboardtober participants!',
+			description: 'limited edition for advent calendar participants!',
 			src: '/storyboardtober-stickers/apple.webp'
 		},
 		{

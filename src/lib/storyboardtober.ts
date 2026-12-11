@@ -31,7 +31,7 @@ export const PREREVEALED_THROUGH = 1;
 export interface StoryboardtoberDay {
 	/** Day of December, 1-31. */
 	day: number;
-	/** Always visible, even while the sticker is still locked. */
+	/** Shown only once the day is revealed; locked days display '???' instead. */
 	word: string;
 	/** Path to this day's sticker, or `null` while you're still drawing it. */
 	image: string | null;

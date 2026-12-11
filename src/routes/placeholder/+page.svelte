@@ -20,12 +20,7 @@
 		<p class="text-glow text-lg text-pretty text-yellow md:text-xl lg:text-2xl">
 			it will soon though!! by mid-october, you shouldn't be able to find this page.
 			<br />
-			<br />if you do, PLSPLSPLS dm
-			<a
-				href="https://hackclub.enterprise.slack.com/team/U08H34LLQQJ"
-				class="text-pink-purple underline hover:decoration-wavy">@kat</a
-			>
-			on slack or email
+			<br />if you do, pls let us know by emailing
 			<a href="mailto:storyboard@hackclub.com" class="text-pink-purple underline hover:decoration-wavy"
 				>storyboard@hackclub.com</a
 			>

@@ -101,8 +101,8 @@
 				class:sbtb-cal-day--locked={!revealed}
 				class:sbtb-cal-day--today={isToday(entry.day)}
 				style="--accent: {accents[i % accents.length]}; --i: {i}"
-				aria-label="{MONTH_LABEL} {entry.day}: {entry.word}, {revealed
-					? 'sticker revealed'
+				aria-label="{MONTH_LABEL} {entry.day}: {revealed
+					? `${entry.word}, sticker revealed`
 					: 'sticker not revealed yet'}"
 			>
 				<span class="sbtb-cal-tape" aria-hidden="true"></span>
@@ -125,7 +125,7 @@
 
 				<div class="sbtb-cal-label">
 					<span class="sbtb-cal-date">{entry.day}</span>
-					<h4 class="sbtb-cal-word">{entry.word}</h4>
+					<h4 class="sbtb-cal-word">{revealed ? entry.word : '???'}</h4>
 				</div>
 			</article>
 		{/each}
