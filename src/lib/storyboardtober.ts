@@ -61,7 +61,7 @@ export const storyboardtober: StoryboardtoberDay[] = [
 	{ day: 20, word: 'Christmas Sweater', image: '/advent-stickers/christmas-sweater.webp' },
 	{ day: 21, word: 'Heart Shaker', image: '/advent-stickers/heart-shaker.webp' },
 	{ day: 22, word: 'Wreath', image: '/advent-stickers/wreath.webp' },
-	{ day: 23, word: '???', image: null },
+	{ day: 23, word: 'Tree', image: '/advent-stickers/tree.webp' },
 	{ day: 24, word: '???', image: null },
 	{ day: 25, word: '???', image: null },
 	{ day: 26, word: '???', image: null },
