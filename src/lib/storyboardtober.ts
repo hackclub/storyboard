@@ -69,7 +69,7 @@ export const storyboardtober: StoryboardtoberDay[] = [
 	{ day: 28, word: 'Polar Bear', image: '/advent-stickers/polar-bear.webp' },
 	{ day: 29, word: 'Hat Club', image: '/advent-stickers/hat-club.webp' },
 	{ day: 30, word: 'Jolly Blahaj', image: '/advent-stickers/blahaj.webp' },
-	{ day: 31, word: '???', image: null }
+	{ day: 31, word: 'Anticipation', image: '/advent-stickers/anticipation.webp' }
 ];
 
 /** Sunday-first, to match `Date#getDay`. */
